@@ -9,3 +9,4 @@ enter only fast reserve velocity, take-profit 1.7, stop 0.4,
 hard 28% drawdown brake. Built for the unseen forward window,
 validated fold/shift, thinner flow and double fees, not
 fitted to a temporary score. Incumbent is duel benchmark only.
+Rank may drop; forward-window survival is the target.
